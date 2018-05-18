@@ -24,7 +24,9 @@ An editing window will open.
 - To save, hit 'esc' followed by ':q'.
 - To quit without saving, hit 'esc' followed by ':q!'.
 
-First things first, we need to invoke bash (as opposed to shell or something else). Your first line should always be: `#!/bin/bash`
+First things first, we need to invoke bash (as opposed to shell or something else). Your first line should always be: 
+
+`#!/bin/bash`
 
 Next, it's helpful to name your file, add a description, and keep track of changes if other people will use your work. I like to keep the name listed the same as my file name so I know how to path to it during other commands. You can create comments using '#'.
 
@@ -34,7 +36,8 @@ You should also be sure to add comments throughout your code for 3 reasons:
 3. You will forget if you haven't looked at the code in awhile. Don't waste your own time.
 
 For longer scripts, I create sections and sometimes subsections. For example:
-I. Input Check & Variable Initialization
+
+I. Input Check & Variable Initialization\n
 II. Image Prep with ISIS3
 II.i. Error handling
 III. Map Projection
