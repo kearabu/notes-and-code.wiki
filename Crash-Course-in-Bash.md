@@ -37,7 +37,7 @@ You should also be sure to add comments throughout your code for 3 reasons:<br/>
 
 <br/>
 For longer scripts, I create sections and sometimes subsections. For example:<br/>
-   I. Input Check & Variable Initialization<br/>
+⋅⋅⋅I. Input Check & Variable Initialization<br/>
    II. Image Prep with ISIS3<br/>
    II.i. Error handling<br/>
    III. Map Projection<br/>
