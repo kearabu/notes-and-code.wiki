@@ -13,7 +13,7 @@ Solving GIS problems.
 
 'INSERT INTO table_name(column_name) query_of_interest`
 
-Here, we are inserting data from our query_of_interest into column_name of table name. You can do something similar by [Altering a Table](#alteratable)
+Here, we are inserting data from our query_of_interest into column_name of table name. You can do something similar by [Altering a Table](#alteratable).
 
 ### Queries
 
