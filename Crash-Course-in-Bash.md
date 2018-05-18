@@ -30,19 +30,15 @@ First things first, we need to invoke bash (as opposed to shell or something els
 
 Next, it's helpful to name your file, add a description, and keep track of changes if other people will use your work. I like to keep the name listed the same as my file name so I know how to path to it during other commands. You can create comments using '#'.
 
-You should also be sure to add comments throughout your code for 3 reasons:
+You should also be sure to add comments throughout your code for 3 reasons:<br/>
    1. So you know what you're doing and you can stay organized.
    2. So other people know what your code does and don't have to ask.
    3. You will forget if you haven't looked at the code in awhile. Don't waste your own time.
 
-For longer scripts, I create sections and sometimes subsections. For example:
-
-   I. Input Check & Variable Initialization
-
-   II. Image Prep with ISIS3
-
-   II.i. Error handling
-
-   III. Map Projection
-
-   IV. Data Extraction
+<br/>
+For longer scripts, I create sections and sometimes subsections. For example:<br/>
+   I. Input Check & Variable Initialization<br/>
+   II. Image Prep with ISIS3<br/>
+   II.i. Error handling<br/>
+   III. Map Projection<br/>
+   IV. Data Extraction<br/>
