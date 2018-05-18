@@ -12,6 +12,7 @@ Solving GIS problems.
 ### Queries
 
 - Count features per facet
+
 `SELECT p.facet_num, count(l.geom) AS total FROM truth_model_10000 p LEFT JOIN hazard_counts_selection_gte40cm l ON st_intersects(p.geom, l.geom) GROUP BY p.facet_num;`
 
 ## Arcmap
