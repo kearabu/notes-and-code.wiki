@@ -29,14 +29,15 @@ First things first, we need to invoke bash (as opposed to shell or something els
 `#!/bin/bash`
 
 Next, it's helpful to name your file, add a description, and keep track of changes if other people will use your work. I like to keep the name listed the same as my file name so I know how to path to it during other commands. You can create comments using '#'.
-`'#########################'
-'#' filename.sh
-'#'
-'#' This file does blah blah blah ....
-'#'
-'#' @author  2018-05-16 Keara Burke
-'#'  updated 2018-05-18 Keara Burke
-'##########################'`
+
+`#########################
+# filename.sh
+#
+# This file does blah blah blah ....
+#
+# @author  2018-05-16 Keara Burke
+#  updated 2018-05-18 Keara Burke
+##########################`
 
 Then you can add commands and comments.
 
