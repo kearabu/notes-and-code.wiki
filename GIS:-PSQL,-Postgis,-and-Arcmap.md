@@ -9,7 +9,7 @@ Solving GIS problems.
 
 ## PSQL
 
-- ##Insert Data 
+- Insert Data 
 
 ### Queries
 
@@ -18,7 +18,7 @@ Here, truth_model_10000 is our polygon data with 10000 facets (triangles) and ha
 
 `SELECT p.facet_num, count(l.geom) AS total FROM truth_model_10000 p LEFT JOIN hazard_counts_selection_gte40cm l ON st_intersects(p.geom, l.geom) GROUP BY p.facet_num;`
 
-We can easily save this output into our database. See [Insert Data](#insert data).
+We can easily save this output into our database. See [Insert Data](#insertdata).
 
 ## Arcmap
 At work, we utilize GIS tools to visualize and map small, irregular space bodies. Since GIS tools are currently based on the Earth with some application to major planets all of which are spherical, we have had to be creative with our solutions.
