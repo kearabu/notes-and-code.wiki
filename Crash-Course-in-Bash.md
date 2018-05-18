@@ -5,10 +5,10 @@ I created this page as a crash course in bash for myself and other interns at my
 - [Create a script](#createascript)
 
 ## File naming conventions
-I use a combination of lowerCamelCase, underscores, and sometimes dates to keep my files organized. I use the following format: thisIsTheCategory_thisIsTheSpecificName_YYYYMMDD.ext. Here are two examples:
+I use a combination of lowerCamelCase, underscores, and sometimes dates to keep my files organized. I use the following format: **thisIsTheCategory_thisIsTheSpecificName_YYYYMMDD.ext**. Here are two examples:
 
-schoolNotes_math464_probabiltyDistributions.docx
-sfdAnalysis_knburke_20180425.pptx
+- schoolNotes_math464_probabiltyDistributions.docx
+- sfdAnalysis_knburke_20180425.pptx
 
 
 ## Create a script
