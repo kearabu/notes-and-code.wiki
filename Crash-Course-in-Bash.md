@@ -30,14 +30,8 @@ First things first, we need to invoke bash (as opposed to shell or something els
 
 Next, it's helpful to name your file, add a description, and keep track of changes if other people will use your work. I like to keep the name listed the same as my file name so I know how to path to it during other commands. You can create comments using '#'.
 
-`#########################
-# filename.sh
-#
-# This file does blah blah blah ....
-#
-# @author  2018-05-16 Keara Burke
-#  updated 2018-05-18 Keara Burke
-##########################`
-
-Then you can add commands and comments.
+You should also be sure to add comments throughout your code for 3 reasons:
+1. So you know what you're doing and you can stay organized.
+2. So other people know what your code does and don't have to ask.
+3. You will forget if you haven't looked at the code in awhile. Don't waste your own time. 
 
