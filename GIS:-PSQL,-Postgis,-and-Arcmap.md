@@ -9,7 +9,11 @@ Solving GIS problems.
 
 ## PSQL
 
-- Insert Data 
+- Insert Data
+
+'INSERT INTO table_name(column_name) query_of_interest`
+
+Here, we are inserting data from our query_of_interest into column_name of table name. You can accomplish a similar 
 
 ### Queries
 
