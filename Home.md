@@ -9,6 +9,11 @@ I'm using this as a reference for school to keep track of notes, quizzes, and ex
 - [Senior Design](https://github.com/kearabu/code_encyclopedia/wiki/Senior-Design)
 
 
+## Work Notes
+
+I'm using this instead of a notebook to keep track of non-ITAR items. 
+
+
 ## Code Encyclopedia
 
 I'm using this as a reference for work and school to keep track of notes, commands, and instructions I make as I learn different programming techniques.
